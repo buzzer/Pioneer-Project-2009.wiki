@@ -11,4 +11,5 @@ See robot model documentation "HERE":http://www.sebastianrockel.de/irp09/html/in
 ** Real-world demo with 2 to 3 Pioneer robots
 
 
-"__Collection of links on my private hp__":http://www.sebastianrockel.de/irp09
+* "__Collection of links on my private hp__":http://www.sebastianrockel.de/irp09
+* "Multi-agent system [Wikipedia]":http://en.wikipedia.org/wiki/Multi-agent_system
