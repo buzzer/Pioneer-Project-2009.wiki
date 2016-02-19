@@ -13,3 +13,4 @@ See robot model documentation "HERE":http://rockel.cc/irp09/html/index.html.
 
 * "__Collection of links on my private hp__":http://rockel.cc/irp09
 * "Multi-agent system [Wikipedia]":http://en.wikipedia.org/wiki/Multi-agent_system
+* Resulting system (video): "YouTube":https://youtu.be/Aey_Sg61gV0?list=PLAs5KnSyckQcUw8JUW1uFNaasu82bTPHp
